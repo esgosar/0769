@@ -1,0 +1,40 @@
+{
+    "0001": {
+        "C\u00f3digo": "0001",
+        "Nombre": "ETICA PROFESIONAL",
+        "Coste": "100",
+        "Horario": "12:00",
+        "Cupo": 119,
+        "Cat.": "ROGELIO ALFREDO SALAZAR DE LEON",
+        "Alumnos": []
+    },
+    "1000": {
+        "C\u00f3digo": "1000",
+        "Nombre": "Profesional Etica",
+        "Coste": "130",
+        "Horario": "13:00",
+        "Cupo": 1,
+        "Cat.": "Parloteando",
+        "Alumnos": [
+            "user"
+        ]
+    },
+    "113": {
+        "C\u00f3digo": "113",
+        "Nombre": "Curos Curso Cruso",
+        "Coste": 120,
+        "Horario": "12:00",
+        "Cupo": 1,
+        "Cat.": "Bryan Chesky",
+        "Alumnos": []
+    },
+    "otro curso m\u00e1s": {
+        "C\u00f3digo": "otro curso m\u00e1s",
+        "Nombre": "ASd",
+        "Coste": 100,
+        "Horario": "12:00",
+        "Cupo": 120,
+        "Cat.": "Alberto",
+        "Alumnos": []
+    }
+}
